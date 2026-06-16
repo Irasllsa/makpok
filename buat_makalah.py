@@ -281,21 +281,18 @@ justify(
     "keterkaitannya dengan kinerja, dengan menempatkan peran kepemimpinan sebagai benang "
     "merah pembahasan.")
 justify(
-    "Sebagai mahasiswa Magister Manajemen Pendidikan, saya kerap mengamati bagaimana isu "
-    "ini hidup dalam keseharian lembaga pendidikan yang saya kenal. Di sebuah sekolah, "
-    "misalnya, saya melihat penghargaan diberikan kepada guru yang dinilai berprestasi "
-    "melalui pengumuman pada saat upacara, pemberian piagam, hingga prioritas untuk "
-    "mengikuti pelatihan atau pengembangan profesi. Bentuk apresiasi semacam ini tampak "
-    "sederhana, namun cukup berpengaruh menumbuhkan semangat dan rasa dihargai di kalangan "
-    "pendidik. Di sisi lain, sanksi juga diterapkan, umumnya berupa teguran lisan bagi guru "
-    "yang sering terlambat atau lalai memenuhi kewajiban administratif seperti perangkat "
-    "pembelajaran. Yang menarik untuk saya cermati, respons setiap guru terhadap kedua hal "
-    "tersebut tidak selalu sama. Sebagian terdorong untuk memperbaiki diri, namun sebagian "
-    "lain justru terlihat kurang termotivasi ketika merasa penghargaan diberikan tanpa "
-    "kriteria yang jelas atau sanksi dijatuhkan secara kurang adil. Pengalaman mengamati "
-    "dinamika inilah yang menumbuhkan ketertarikan saya untuk menelaah lebih jauh bagaimana "
-    "penghargaan dan sanksi sebaiknya dikelola agar benar-benar berdampak positif terhadap "
-    "kinerja.")
+    "Fenomena penghargaan dan sanksi ini sebenarnya mudah dijumpai dalam konteks lembaga "
+    "pendidikan. Sebagai gambaran umum, penghargaan kerap diberikan kepada guru yang dinilai "
+    "berprestasi, baik melalui pengumuman pada saat upacara, pemberian piagam, maupun "
+    "kesempatan mengikuti pelatihan dan pengembangan profesi. Di sisi lain, sanksi umumnya "
+    "hadir dalam bentuk yang lebih ringan, seperti teguran bagi yang terlambat atau lalai "
+    "memenuhi kewajiban administratif. Hal yang menarik untuk dicermati, respons setiap orang "
+    "terhadap kedua hal tersebut tidak selalu sama. Sebagian terdorong untuk memperbaiki "
+    "diri, sementara sebagian lain justru kurang termotivasi ketika penghargaan dirasa tidak "
+    "memiliki kriteria yang jelas atau sanksi dianggap kurang adil. Gambaran sederhana inilah "
+    "yang mendorong penulis untuk menelaah lebih jauh melalui kajian pustaka, bagaimana "
+    "sebenarnya penghargaan dan sanksi sebaiknya dikelola agar benar-benar berdampak positif "
+    "terhadap kinerja.")
 
 heading("1.2  Rumusan Masalah")
 justify("Berdasarkan latar belakang di atas, masalah yang dibahas dalam makalah ini "
@@ -406,16 +403,17 @@ bullet("Penghargaan finansial, misalnya gaji yang layak, bonus atas pencapaian t
 bullet("Penghargaan non-finansial, misalnya pujian, pengakuan atas prestasi, piagam, "
        "kesempatan mengikuti pelatihan, serta promosi jabatan.")
 justify(
-    "Dari pengamatan saya di lingkungan pendidikan, kedua bentuk penghargaan tersebut sama-sama "
-    "ada. Penghargaan finansial biasanya melekat pada tunjangan sertifikasi atau tunjangan "
-    "kinerja, sedangkan penghargaan non-finansial muncul dalam bentuk pemilihan guru "
-    "berprestasi, pemberian kesempatan mengikuti pelatihan, hingga kepercayaan untuk memegang "
-    "tugas tambahan seperti menjadi wakil kepala sekolah. Menurut saya, untuk konteks "
-    "pendidik, bentuk penghargaan non-finansial sering kali lebih berkesan. Alasannya, "
-    "pekerjaan mendidik banyak bertumpu pada panggilan profesi, sehingga pengakuan atas "
-    "dedikasi dan kesempatan untuk berkembang terasa lebih bermakna daripada sekadar nominal "
-    "tambahan. Meski begitu, saya menyadari bahwa penghargaan finansial tetap penting sebagai "
-    "bentuk penghargaan yang adil atas beban kerja yang dijalankan.")
+    "Jika dikaitkan dengan konteks pendidikan, kedua bentuk penghargaan tersebut umumnya "
+    "sama-sama diterapkan. Penghargaan finansial biasanya melekat pada tunjangan sertifikasi "
+    "atau tunjangan kinerja, sedangkan penghargaan non-finansial dapat berupa pemilihan guru "
+    "berprestasi, kesempatan mengikuti pelatihan, hingga kepercayaan untuk memegang tugas "
+    "tambahan seperti menjadi wakil kepala sekolah. Merujuk pada uraian sebelumnya, penulis "
+    "berpendapat bahwa bentuk penghargaan non-finansial cenderung lebih bermakna bagi "
+    "pendidik. Argumen ini berangkat dari pemikiran bahwa pekerjaan mendidik banyak bertumpu "
+    "pada panggilan profesi, sehingga pengakuan atas dedikasi dan kesempatan untuk berkembang "
+    "dapat terasa lebih berharga daripada sekadar tambahan nominal. Kendati demikian, "
+    "penghargaan finansial tetap penting sebagai wujud keadilan atas beban kerja yang "
+    "dijalankan.")
 
 heading("2.3  Konsep Sanksi (Punishment)")
 justify(
@@ -517,15 +515,15 @@ justify(
     "dorong yang lebih konsisten, sementara hukuman bekerja secara lebih bergantung pada "
     "konteks dan persepsi keadilan.")
 justify(
-    "Berdasarkan pengamatan saya sendiri, pola tersebut cukup masuk akal. Di lingkungan "
-    "pendidikan, sanksi yang diterapkan umumnya tergolong ringan, misalnya teguran lisan, "
-    "sehingga efek langsungnya terhadap kinerja tidak selalu terlihat besar. Selain itu, "
-    "banyak pendidik bekerja karena dorongan dari dalam diri, bukan semata-mata karena takut "
-    "dihukum. Saya juga memperhatikan bahwa ketika sebuah sanksi dirasa tidak adil atau "
-    "diterapkan tanpa penjelasan yang memadai, dampaknya cenderung negatif, yaitu menurunnya "
-    "semangat, bukan justru perbaikan. Karena itu, menurut saya kunci keberhasilan bukan "
-    "terletak pada seberapa keras sanksi diberikan, melainkan pada seberapa adil dan jelas "
-    "sanksi tersebut dijalankan.")
+    "Pola tersebut dapat dipahami secara logis. Dalam konteks pendidikan, sanksi yang "
+    "diterapkan umumnya tergolong ringan, misalnya teguran lisan, sehingga pengaruh "
+    "langsungnya terhadap kinerja tidak selalu tampak besar. Selain itu, sebagaimana telah "
+    "disinggung sebelumnya, motivasi pendidik banyak bersumber dari dalam diri, bukan semata "
+    "dari rasa takut terhadap hukuman. Penulis berpendapat bahwa ketika sebuah sanksi dirasa "
+    "tidak adil atau diterapkan tanpa penjelasan yang memadai, dampaknya cenderung negatif "
+    "berupa menurunnya semangat kerja, bukan perbaikan perilaku. Dengan demikian, kunci "
+    "keberhasilan tampaknya tidak terletak pada seberapa keras sanksi diberikan, melainkan "
+    "pada seberapa adil dan jelas sanksi tersebut dijalankan.")
 
 heading("2.6  Peran Kepemimpinan dalam Penerapan Penghargaan dan Sanksi")
 justify(
@@ -572,18 +570,17 @@ justify(
     "korektif dan mendidik, sejalan dengan nilai-nilai yang diemban dunia pendidikan itu "
     "sendiri.")
 justify(
-    "Berdasarkan apa yang saya amati, sekolah pada umumnya sudah memiliki bentuk penghargaan "
-    "dan sanksi yang cukup beragam. Penghargaan tampak pada pemilihan guru atau tenaga "
-    "kependidikan berprestasi, baik di tingkat sekolah maupun kabupaten, serta pemberian "
+    "Dalam praktiknya, lembaga pendidikan umumnya telah memiliki bentuk penghargaan dan "
+    "sanksi yang cukup beragam. Penghargaan dapat dijumpai melalui pemilihan guru atau tenaga "
+    "kependidikan berprestasi, baik di tingkat sekolah maupun daerah, serta pemberian "
     "kesempatan untuk melanjutkan studi atau mengikuti kegiatan pengembangan profesi. "
     "Sementara itu, sanksi biasanya mengikuti aturan disiplin pegawai yang bersifat "
     "bertingkat, dimulai dari teguran lisan, teguran tertulis, hingga konsekuensi yang lebih "
-    "berat untuk pelanggaran serius. Sebagai seseorang yang sedang mendalami manajemen "
-    "pendidikan, saya berpandangan bahwa penghargaan yang paling sesuai bagi pendidik adalah "
-    "yang menyentuh sisi profesional, misalnya pengakuan atas inovasi pembelajaran dan "
-    "dukungan untuk terus belajar. Penghargaan semacam ini tidak hanya meningkatkan motivasi "
-    "individu, tetapi juga berdampak langsung pada mutu pembelajaran yang diterima peserta "
-    "didik.")
+    "berat untuk pelanggaran serius. Dari kajian yang telah diuraikan, penulis berpandangan "
+    "bahwa penghargaan yang paling sesuai bagi pendidik adalah yang menyentuh sisi "
+    "profesional, misalnya pengakuan atas inovasi pembelajaran dan dukungan untuk terus "
+    "belajar. Penghargaan semacam ini tidak hanya meningkatkan motivasi individu, tetapi juga "
+    "berpotensi berdampak langsung pada mutu pembelajaran yang diterima peserta didik.")
 page_break()
 
 # =========================================================
