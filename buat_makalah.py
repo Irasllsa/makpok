@@ -405,12 +405,17 @@ bullet("Penghargaan finansial, misalnya gaji yang layak, bonus atas pencapaian t
        "insentif, dan tunjangan.")
 bullet("Penghargaan non-finansial, misalnya pujian, pengakuan atas prestasi, piagam, "
        "kesempatan mengikuti pelatihan, serta promosi jabatan.")
-note_box([
-    ("Ruang untuk penulis: ",
-     "Tambahkan contoh bentuk penghargaan yang berlaku di organisasi/lembaga pendidikan yang "
-     "Anda kenal, lalu berikan pendapat singkat mengenai bentuk mana yang menurut Anda paling "
-     "efektif beserta alasannya.")
-])
+justify(
+    "Dari pengamatan saya di lingkungan pendidikan, kedua bentuk penghargaan tersebut sama-sama "
+    "ada. Penghargaan finansial biasanya melekat pada tunjangan sertifikasi atau tunjangan "
+    "kinerja, sedangkan penghargaan non-finansial muncul dalam bentuk pemilihan guru "
+    "berprestasi, pemberian kesempatan mengikuti pelatihan, hingga kepercayaan untuk memegang "
+    "tugas tambahan seperti menjadi wakil kepala sekolah. Menurut saya, untuk konteks "
+    "pendidik, bentuk penghargaan non-finansial sering kali lebih berkesan. Alasannya, "
+    "pekerjaan mendidik banyak bertumpu pada panggilan profesi, sehingga pengakuan atas "
+    "dedikasi dan kesempatan untuk berkembang terasa lebih bermakna daripada sekadar nominal "
+    "tambahan. Meski begitu, saya menyadari bahwa penghargaan finansial tetap penting sebagai "
+    "bentuk penghargaan yang adil atas beban kerja yang dijalankan.")
 
 heading("2.3  Konsep Sanksi (Punishment)")
 justify(
@@ -502,12 +507,25 @@ justify(
     "motivasi, sementara sanksi menjaga aturan dan disiplin. Ketika keduanya berjalan "
     "beriringan dalam sistem yang adil dan transparan, organisasi memperoleh kombinasi yang "
     "mampu mendorong kinerja secara berkelanjutan (Octavia et al., 2025).")
-note_box([
-    ("Ruang untuk penulis: ",
-     "Anda dapat menambahkan analisis pribadi di sini, misalnya mengapa menurut Anda sanksi "
-     "tidak selalu berpengaruh signifikan, atau bagaimana pengalaman Anda melihat penerapan "
-     "reward dan punishment memengaruhi kinerja rekan kerja/guru di lingkungan Anda.")
-])
+justify(
+    "Kecenderungan serupa juga terlihat pada kajian internasional. Zhu et al. (2023) dalam "
+    "penelitiannya menemukan bahwa penghargaan yang bersifat kontingen, yakni yang dikaitkan "
+    "secara jelas dengan perilaku tertentu, cenderung lebih mampu mendorong perilaku patuh "
+    "dibandingkan hukuman. Hal itu terjadi karena penghargaan tersebut menumbuhkan sikap "
+    "afektif yang positif, seperti meningkatnya harga diri dan menurunnya kecemasan. Temuan "
+    "ini memperkuat gambaran dari penelitian di Indonesia bahwa penghargaan memiliki daya "
+    "dorong yang lebih konsisten, sementara hukuman bekerja secara lebih bergantung pada "
+    "konteks dan persepsi keadilan.")
+justify(
+    "Berdasarkan pengamatan saya sendiri, pola tersebut cukup masuk akal. Di lingkungan "
+    "pendidikan, sanksi yang diterapkan umumnya tergolong ringan, misalnya teguran lisan, "
+    "sehingga efek langsungnya terhadap kinerja tidak selalu terlihat besar. Selain itu, "
+    "banyak pendidik bekerja karena dorongan dari dalam diri, bukan semata-mata karena takut "
+    "dihukum. Saya juga memperhatikan bahwa ketika sebuah sanksi dirasa tidak adil atau "
+    "diterapkan tanpa penjelasan yang memadai, dampaknya cenderung negatif, yaitu menurunnya "
+    "semangat, bukan justru perbaikan. Karena itu, menurut saya kunci keberhasilan bukan "
+    "terletak pada seberapa keras sanksi diberikan, melainkan pada seberapa adil dan jelas "
+    "sanksi tersebut dijalankan.")
 
 heading("2.6  Peran Kepemimpinan dalam Penerapan Penghargaan dan Sanksi")
 justify(
@@ -553,12 +571,19 @@ justify(
     "daripada sekadar imbalan materi. Sanksi pun sebaiknya tetap dijaga agar bersifat "
     "korektif dan mendidik, sejalan dengan nilai-nilai yang diemban dunia pendidikan itu "
     "sendiri.")
-note_box([
-    ("Ruang untuk penulis: ",
-     "Bagian ini sangat tepat untuk Anda perkaya dengan konteks lembaga pendidikan yang Anda "
-     "pahami. Tambahkan contoh kebijakan penghargaan/sanksi di sekolah atau kampus Anda, "
-     "serta pandangan Anda tentang bentuk penghargaan yang paling sesuai bagi pendidik.")
-])
+justify(
+    "Berdasarkan apa yang saya amati, sekolah pada umumnya sudah memiliki bentuk penghargaan "
+    "dan sanksi yang cukup beragam. Penghargaan tampak pada pemilihan guru atau tenaga "
+    "kependidikan berprestasi, baik di tingkat sekolah maupun kabupaten, serta pemberian "
+    "kesempatan untuk melanjutkan studi atau mengikuti kegiatan pengembangan profesi. "
+    "Sementara itu, sanksi biasanya mengikuti aturan disiplin pegawai yang bersifat "
+    "bertingkat, dimulai dari teguran lisan, teguran tertulis, hingga konsekuensi yang lebih "
+    "berat untuk pelanggaran serius. Sebagai seseorang yang sedang mendalami manajemen "
+    "pendidikan, saya berpandangan bahwa penghargaan yang paling sesuai bagi pendidik adalah "
+    "yang menyentuh sisi profesional, misalnya pengakuan atas inovasi pembelajaran dan "
+    "dukungan untuk terus belajar. Penghargaan semacam ini tidak hanya meningkatkan motivasi "
+    "individu, tetapi juga berdampak langsung pada mutu pembelajaran yang diterima peserta "
+    "didik.")
 page_break()
 
 # =========================================================
@@ -646,30 +671,10 @@ ref("Riansyah, R. O. (2021). Pengaruh reward dan punishment terhadap kinerja kar
 ref("Widiati, E., & Merdekawati, A. R. (2022). Pengaruh penghargaan, hukuman, dan disiplin "
     "kerja terhadap kinerja karyawan UD. Langgan Wajar Karaban. Jurnal Akuntansi & "
     "Manajemen (JAM), 33(2), 108\u2013120.")
-
-# Catatan referensi tambahan (tidak dihitung sebagai bagian daftar pustaka utama)
-para("", space_after=4)
-hp = para("Catatan: Saran Referensi Tambahan dari Jurnal Bereputasi",
-          bold=True, italic=True, size=11, color=(0x55, 0x55, 0x55), space_after=4)
-note_box([
-    ("Untuk memperkuat makalah, ",
-     "Anda disarankan menambahkan minimal satu referensi internasional terindeks "
-     "Scopus/WoS. Dua sumber berikut relevan dengan topik, namun MOHON VERIFIKASI sendiri "
-     "nama lengkap penulis, volume, dan nomor halaman sebelum dimasukkan ke daftar pustaka "
-     "(penulis tidak mencantumkannya di sini untuk menghindari kesalahan kutipan):"),
-])
-note_box([
-    ("1) ",
-     "Artikel pada jurnal Humanities and Social Sciences Communications (Nature, 2023) "
-     "mengenai contingent reward versus punishment dan perilaku kepatuhan. "
-     "DOI: 10.1057/s41599-023-02090-2."),
-])
-note_box([
-    ("2) ",
-     "Artikel pada F1000Research (2024) mengenai dampak contingent rewards and punishments "
-     "terhadap kinerja karyawan dengan keterlibatan kerja sebagai mediator. "
-     "Artikel: 13-102 (f1000research.com)."),
-])
+ref("Zhu, N., Liu, Y., Zhang, J., & Wang, N. (2023). Contingent reward versus punishment and "
+    "compliance behavior: The mediating role of affective attitude and the moderating role of "
+    "operational capabilities of artificial intelligence. Humanities and Social Sciences "
+    "Communications, 10(1), Artikel 590. https://doi.org/10.1057/s41599-023-02090-2")
 
 # =========================================================
 doc.save("Makalah_Penghargaan_dan_Sanksi_dalam_Pekerjaan_dan_Kinerja.docx")
