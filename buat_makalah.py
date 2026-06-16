@@ -280,12 +280,22 @@ justify(
     "tersebut, makalah ini disusun untuk mengkaji konsep penghargaan dan sanksi serta "
     "keterkaitannya dengan kinerja, dengan menempatkan peran kepemimpinan sebagai benang "
     "merah pembahasan.")
-note_box([
-    ("Ruang untuk penulis: ",
-     "Silakan tambahkan satu paragraf berisi fenomena atau pengalaman nyata di lingkungan "
-     "kerja/lembaga pendidikan yang Anda kenal, misalnya bentuk penghargaan atau sanksi yang "
-     "pernah Anda amati, agar latar belakang terasa lebih kontekstual dan personal.")
-])
+justify(
+    "Sebagai mahasiswa Magister Manajemen Pendidikan, saya kerap mengamati bagaimana isu "
+    "ini hidup dalam keseharian lembaga pendidikan yang saya kenal. Di sebuah sekolah, "
+    "misalnya, saya melihat penghargaan diberikan kepada guru yang dinilai berprestasi "
+    "melalui pengumuman pada saat upacara, pemberian piagam, hingga prioritas untuk "
+    "mengikuti pelatihan atau pengembangan profesi. Bentuk apresiasi semacam ini tampak "
+    "sederhana, namun cukup berpengaruh menumbuhkan semangat dan rasa dihargai di kalangan "
+    "pendidik. Di sisi lain, sanksi juga diterapkan, umumnya berupa teguran lisan bagi guru "
+    "yang sering terlambat atau lalai memenuhi kewajiban administratif seperti perangkat "
+    "pembelajaran. Yang menarik untuk saya cermati, respons setiap guru terhadap kedua hal "
+    "tersebut tidak selalu sama. Sebagian terdorong untuk memperbaiki diri, namun sebagian "
+    "lain justru terlihat kurang termotivasi ketika merasa penghargaan diberikan tanpa "
+    "kriteria yang jelas atau sanksi dijatuhkan secara kurang adil. Pengalaman mengamati "
+    "dinamika inilah yang menumbuhkan ketertarikan saya untuk menelaah lebih jauh bagaimana "
+    "penghargaan dan sanksi sebaiknya dikelola agar benar-benar berdampak positif terhadap "
+    "kinerja.")
 
 heading("1.2  Rumusan Masalah")
 justify("Berdasarkan latar belakang di atas, masalah yang dibahas dalam makalah ini "
